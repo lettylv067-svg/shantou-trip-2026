@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>汕头 4 日 · 单人女生本地深度版 · 5.31-6.3</title>
+<style>
+:root{
+  --ink:#1a1814;
+  --ink2:#4a3f33;
+  --ink3:#857668;
+  --rust:#c63d1f;       /* 潮汕朱红 */
+  --rust2:#8a2410;
+  --jade:#3a6957;       /* 工夫茶绿 */
+  --gold:#b88324;       /* 朥饼金 */
+  --paper:#fbf6ec;
+  --bg:#fdf9f1;
+  --line:rgba(198,61,31,.16);
+  --shadow:0 8px 28px rgba(60,30,15,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:"PingFang SC","Hiragino Sans GB","Songti SC",serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:15.5px;-webkit-font-smoothing:antialiased}
+
+/* sticky 顶部 */
+.top{position:sticky;top:0;z-index:50;background:rgba(253,249,241,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px 28px;display:flex;justify-content:space-between;align-items:center}
+.top .brand{font-weight:700;color:var(--rust2);letter-spacing:1px;font-size:15px}
+.top .brand .seal{display:inline-block;background:var(--rust);color:#fff;padding:3px 10px;border-radius:3px;font-size:12px;letter-spacing:2px;margin-right:8px;font-family:"Songti SC",serif}
+.top .ver{font-size:12px;color:var(--ink3)}
+
+/* hero */
+.hero{padding:70px 28px 50px;text-align:center;position:relative;background:radial-gradient(ellipse at top,rgba(198,61,31,.08) 0%,transparent 60%)}
+.hero h1{font-size:44px;font-weight:600;letter-spacing:4px;color:var(--ink);font-family:"Songti SC",serif;line-height:1.3}
+.hero h1 em{font-style:normal;color:var(--rust);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:6px;background:rgba(198,61,31,.2);z-index:-1}
+.hero .lead{margin-top:22px;font-size:16px;color:var(--ink2);max-width:720px;margin-left:auto;margin-right:auto;letter-spacing:.3px}
+.hero .meta{margin-top:30px;display:inline-flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.hero .meta span{padding:6px 14px;background:#fff;border:1px solid var(--line);border-radius:100px;font-size:12.5px;color:var(--ink2)}
+.hero .meta b{color:var(--rust)}
+.hero .stamp{position:absolute;top:60px;right:60px;width:84px;height:84px;border:2px solid var(--rust);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--rust);font-weight:700;font-size:11px;line-height:1.4;transform:rotate(-10deg);background:rgba(255,255,255,.6);text-align:center;letter-spacing:1px;font-family:"Songti SC",serif}
+.hero .stamp b{display:block;font-size:18px;letter-spacing:2px;margin-bottom:2px}
+
+/* main */
+main{max-width:1080px;margin:0 auto;padding:30px 24px 60px}
+
+/* section title */
+.sec-title{font-family:"Songti SC",serif;font-size:24px;font-weight:600;color:var(--rust2);letter-spacing:2px;margin:50px 0 24px;padding-bottom:12px;border-bottom:2px solid var(--rust);display:inline-block}
+.sec-title em{font-style:normal;background:var(--rust);color:#fff;padding:3px 8px;font-size:13px;border-radius:3px;letter-spacing:2px;margin-right:10px;vertical-align:middle}
+
+/* 主张框 */
+.pitch{background:linear-gradient(135deg,#fff,var(--paper));border:1px solid var(--line);border-radius:14px;padding:28px 32px;margin-bottom:28px;box-shadow:var(--shadow)}
+.pitch h3{color:var(--rust2);font-size:17px;margin-bottom:14px;letter-spacing:1px}
+.pitch p{color:var(--ink2);font-size:14.5px;margin-bottom:8px}
+.pitch p strong{color:var(--rust);font-weight:600}
+.pitch .quote{margin-top:14px;padding:12px 18px;background:rgba(198,61,31,.06);border-left:3px solid var(--rust);font-size:14px;color:var(--ink2);font-style:italic}
+
+/* 决策卡 */
+.decisions{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:30px}
+.dc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow)}
+.dc .label{font-size:11px;letter-spacing:2px;color:var(--rust);font-weight:600;margin-bottom:6px}
+.dc .title{font-family:"Songti SC",serif;font-size:17px;color:var(--ink);font-weight:600;margin-bottom:8px}
+.dc .reason{font-size:13px;color:var(--ink3);line-height:1.7}
+.dc .reason b{color:var(--ink2)}
+
+/* 7 类本地货 */
+.locals{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:30px}
+.local{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);position:relative;transition:transform .2s}
+.local:hover{transform:translateY(-3px)}
+.local .num{position:absolute;top:-10px;left:18px;background:var(--rust);color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;font-family:"Songti SC",serif}
+.local h4{font-family:"Songti SC",serif;font-size:18px;color:var(--ink);font-weight:600;margin-bottom:6px;letter-spacing:1px}
+.local .tag{display:inline-block;background:rgba(58,105,87,.1);color:var(--jade);padding:2px 8px;border-radius:3px;font-size:11px;margin-bottom:10px;letter-spacing:.5px}
+.local .why{font-size:13.5px;color:var(--ink2);line-height:1.75;margin-bottom:10px}
+.local .why strong{color:var(--rust);font-weight:600}
+.local .where{font-size:12px;color:var(--ink3);padding-top:10px;border-top:1px dashed var(--line)}
+.local .where b{color:var(--ink);font-weight:600}
+.local .xhs{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.local .xhs a{display:inline-flex;align-items:center;gap:4px;padding:5px 10px;background:linear-gradient(135deg,#ff2442,#ff5577);color:#fff;border-radius:100px;font-size:11px;text-decoration:none;font-weight:500}
+.local .xhs a.bili{background:linear-gradient(135deg,#00a1d6,#3ec1e8)}
+.local .xhs a::before{content:"📕";margin-right:2px}
+.local .xhs a.bili::before{content:"📺"}
+
+/* 行程概览（住宿时间线） */
+.timeline{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 32px;box-shadow:var(--shadow);margin-bottom:30px}
+.timeline-row{display:grid;grid-template-columns:80px 1fr;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.timeline-row:last-child{border-bottom:none}
+.timeline-row .day{font-family:"Songti SC",serif;font-weight:600;color:var(--rust);font-size:15px;letter-spacing:1px}
+.timeline-row .day .date{display:block;font-size:11px;color:var(--ink3);font-weight:400;margin-top:2px}
+.timeline-row .what{font-size:14px;color:var(--ink2);line-height:1.8}
+.timeline-row .what b{color:var(--ink)}
+.timeline-row .what .tag{display:inline-block;padding:1px 7px;background:var(--paper);border:1px solid var(--line);border-radius:3px;font-size:11px;color:var(--rust);margin-right:6px;letter-spacing:.5px}
+
+/* 每日行程 */
+.day-card{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:24px;overflow:hidden;box-shadow:var(--shadow)}
+.day-head{padding:24px 30px;background:linear-gradient(135deg,var(--rust2),var(--rust));color:#fff;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px}
+.day-head .left h3{font-family:"Songti SC",serif;font-size:24px;font-weight:600;letter-spacing:2px;margin-bottom:4px}
+.day-head .left .sub{font-size:13px;opacity:.92;letter-spacing:.5px}
+.day-head .right{font-size:12px;text-align:right;opacity:.88}
+.day-head .right b{font-size:14px;display:block;margin-bottom:2px}
+
+.day-body{padding:20px 30px}
+.slot{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.slot:last-child{border-bottom:none}
+.slot .time{font-family:"Songti SC",serif;font-weight:600;color:var(--rust);font-size:14px}
+.slot .time .dur{display:block;font-size:11px;color:var(--ink3);font-weight:400;margin-top:2px}
+.slot .body h5{font-family:"Songti SC",serif;font-size:16px;color:var(--ink);font-weight:600;margin-bottom:4px;letter-spacing:.5px}
+.slot .body h5 .star{color:var(--rust);margin-left:6px}
+.slot .body .desc{font-size:13.5px;color:var(--ink2);line-height:1.75;margin-bottom:6px}
+.slot .body .desc b{color:var(--rust)}
+.slot .body .desc em{font-style:normal;background:rgba(198,61,31,.08);padding:1px 5px;border-radius:3px;color:var(--rust2)}
+.slot .body .meta{font-size:11.5px;color:var(--ink3);margin-top:4px}
+.slot .body .meta span{display:inline-block;margin-right:12px}
+.slot .body .meta b{color:var(--ink2)}
+
+/* tips 网格 */
+.tips{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 30px;margin-top:20px;box-shadow:var(--shadow)}
+.tips h3{color:var(--rust2);font-family:"Songti SC",serif;font-size:18px;letter-spacing:1px;margin-bottom:18px}
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tip{padding:14px 16px;background:var(--paper);border-radius:10px;border-left:3px solid var(--rust)}
+.tip .label{font-size:11px;color:var(--rust);letter-spacing:1.5px;font-weight:600;margin-bottom:4px}
+.tip .text{font-size:13px;color:var(--ink2);line-height:1.7}
+.tip .text b{color:var(--ink)}
+
+/* 警告 */
+.warn{background:linear-gradient(135deg,rgba(255,222,179,.4),rgba(255,200,150,.4));border:1px solid rgba(198,61,31,.3);border-radius:12px;padding:18px 22px;margin:18px 0;font-size:13.5px;color:var(--ink2);line-height:1.75}
+.warn b{color:var(--rust2)}
+.warn::before{content:"⚠️ ";font-size:14px;margin-right:4px}
+
+footer{text-align:center;padding:30px 24px 50px;color:var(--ink3);font-size:11.5px;line-height:1.8}
+
+@media (max-width:680px){
+  .hero h1{font-size:30px}
+  .hero .stamp{display:none}
+  .day-head .left h3{font-size:20px}
+  .day-body{padding:16px 20px}
+  .slot{grid-template-columns:70px 1fr;gap:10px}
+  .timeline-row{grid-template-columns:60px 1fr;gap:10px}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="brand"><span class="seal">汕</span>汕头 4 日 · 单人女生本地深度版</div>
+  <div class="ver">v1 · 2026.5.29 · Letty 替朋友</div>
+</div>
+
+<div class="hero">
+  <div class="stamp"><div><b>汕</b>4 日<br>单人版</div></div>
+  <h1>只吃 <em>离开汕头就吃不到</em> 的<br><span style="font-size:28px;color:var(--ink2);letter-spacing:2px;">广州能复刻的，全部踢出菜单</span></h1>
+  <p class="lead">本版规避所有"广州能吃到的潮汕菜"——八合里 / 海记 / 富苑 / 飘香 / 福合埕全部不在表上。<br>留下的是<strong style="color:var(--rust)">粿汁、鱼饭、达濠鱼丸、爱西干面、潮州工夫茶 21 道</strong>这些"出省即走味"的本地货。</p>
+  <div class="meta">
+    <span>📅 <b>5.31 周日晚 - 6.3 周三晚</b></span>
+    <span>🚄 高铁 · 单人</span>
+    <span>👩 单人女生友好度 ⭐⭐⭐</span>
+    <span>🚫 生腌 0 耐受 · 全程无生海鲜</span>
+    <span>🌙 夜糜 22:00 前结束</span>
+  </div>
+</div>
+
+<main>
+
+<!-- 主张 -->
+<div class="pitch">
+  <h3>🎯 这次的核心判断（先讲清楚）</h3>
+  <p>朋友画像 = <strong>吃喝玩乐型 · 单人女生 · 在广州待过 1-2 年</strong>。</p>
+  <p>这三条画像合起来对推荐姿势的限制是：① 不能推广州遍地的潮汕连锁，② 不能推需要熬夜或人多才能撑的场子，③ 不能推生腌（朋友 0 耐受）。</p>
+  <div class="quote">所以本次的 WOW 锚点不是"潮汕牛肉锅 36 部位"——那是广州遍地——而是<strong>"出汕头即走味"的本地独有食物 + 潮州一日往返的工夫茶 21 道仪式 + 达濠半日的离岛感</strong>。</div>
+</div>
+
+<!-- 关键决策 -->
+<h2 class="sec-title"><em>01</em>我替朋友做的关键决策</h2>
+
+<div class="decisions">
+  <div class="dc">
+    <div class="label">DECISION 1</div>
+    <div class="title">4 天 3 夜（不是 3 天）</div>
+    <div class="reason">周日晚到 = D1 实际 0 玩。3 天版只剩 1.5 天，潮州 + 汕头老城会撕裂。<b>4 天才能装下 3 个 WOW</b>。</div>
+  </div>
+  <div class="dc">
+    <div class="label">DECISION 2</div>
+    <div class="title">全程住小公园 · 不分住潮州</div>
+    <div class="reason">汕头→潮州高铁 25 分钟 ¥17.5，比汕头打车去澄海还快。<b>D3 当日往返</b>，符合"非必要不换酒店"。</div>
+  </div>
+  <div class="dc">
+    <div class="label">DECISION 3</div>
+    <div class="title">D2 强制下午午休</div>
+    <div class="reason">潮汕人真午睡，14-16 点老城店铺一半关门。<b>硬冲 = 看铁门</b>。这段时间回酒店休息是最优解。</div>
+  </div>
+  <div class="dc">
+    <div class="label">DECISION 4</div>
+    <div class="title">D4 礐石 → 改达濠</div>
+    <div class="reason">达濠鱼丸软嫩离岛即垮，<b>必须本地吃</b>。达濠隔海正对礐石，远眺一样收。打车 25 分钟 ¥40，单人完全 OK。</div>
+  </div>
+  <div class="dc">
+    <div class="label">DECISION 5</div>
+    <div class="title">夜糜 22:00 前结束</div>
+    <div class="reason">单人女生不熬凌晨档。D2 建业酒家 20:00 入场、22:00 前回酒店，<b>只点熟食线</b>避开生腌。</div>
+  </div>
+  <div class="dc">
+    <div class="label">DECISION 6</div>
+    <div class="title">餐厅按"四时段"铺</div>
+    <div class="reason">早茶（粿汁）/ 午正餐（鱼饭线）/ 下午扫街（粿食 + 蚝烙）/ 夜糜（建业熟食）。<b>不重复，不堆胃</b>。</div>
+  </div>
+</div>
+
+<!-- 7 类本地独有 -->
+<h2 class="sec-title"><em>02</em>7 类"离开汕头就吃不到"的本地货</h2>
+
+<div class="locals">
+
+  <div class="local">
+    <span class="num">1</span>
+    <h4>粿汁</h4>
+    <span class="tag">汕头独有早餐</span>
+    <p class="why">粿皮 + 卤汁 + 鸡蛋 + 卤肠的早餐组合，<strong>潮州都没这玩意</strong>。广州几乎找不到正宗版。汕头第一口必须是它。</p>
+    <div class="where"><b>益昌粿汁</b>（外马路总店）/ <b>飘香</b>家粿汁（不是飘香小吃店）</div>
+    <div class="xhs">
+      <a href="https://www.xiaohongshu.com/search_result?keyword=%E7%9B%8A%E6%98%8C%E7%B2%BF%E6%B1%81" target="_blank">小红书</a>
+      <a class="bili" href="https://search.bilibili.com/all?keyword=%E6%B1%95%E5%A4%B4%E7%B2%BF%E6%B1%81" target="_blank">B 站</a>
+    </div>
+  </div>
+
+  <div class="local">
+    <span class="num">2</span>
+    <h4>粿食家族</h4>
+    <span class="tag">老市场现做</span>
+    <p class="why">红桃粿 / 无米粿 / 笋粿 / 韭菜粿 / 鼠曲粿——<strong>广州 0 家</strong>能买到现做现卖的版本。镇邦街、国平路有老铺，下午是黄金时段。</p>
+    <div class="where"><b>镇邦街粿食铺</b> / <b>国平路老市场</b>（路边铺现蒸现切）</div>
+    <div class="xhs">
+      <a href="https://www.xiaohongshu.com/search_result?keyword=%E6%B1%95%E5%A4%B4%20%E7%BA%A2%E6%A1%83%E7%B2%BF" target="_blank">小红书</a>
+      <a class="bili" href="https://search.bilibili.com/all?keyword=%E6%BD%AE%E6%B1%95%E7%B2%BF%E9%A3%9F" target="_blank">B 站</a>
+    </div>
+  </div>
+
+  <div class="local">
+    <span class="num">3</span>
+    <h4>鱼饭</h4>
+    <span class="tag">潮汕独有冷盘形态</span>
+    <p class="why"><strong>是煮鱼不是腌</strong>，蘸豆酱吃，鲜到吐舌。出了潮汕全部走味，巴浪鱼饭 / 那哥鱼饭 / 乌鲳鱼饭都是必试。这玩意广州除了少数潮汕馆，根本不是这个鲜度。</p>
+    <div class="where"><b>老姿娘海鲜饭店</b>（博爱路，本地人带客最多）</div>
+    <div class="xhs">
+      <a href="https://www.xiaohongshu.com/search_result?keyword=%E6%B1%95%E5%A4%B4%20%E9%B1%BC%E9%A5%AD" target="_blank">小红书</a>
+      <a class="bili" href="https://search.bilibili.com/all?keyword=%E6%BD%AE%E6%B1%95%E9%B1%BC%E9%A5%AD" target="_blank">B 站</a>
+    </div>
+  </div>
+
+  <div class="local">
+    <span class="num">4</span>
+    <h4>达濠鱼丸 + 达濠豆腐</h4>
+    <span class="tag">国家地理标志 · 必须本地吃</span>
+    <p class="why">达濠鱼丸<strong>软嫩到搁 2 小时口感就垮</strong>，根本运不走。广州那种 Q 弹鱼丸<strong>根本不是这个东西</strong>。达濠豆腐是国家地理标志，豆腐花软到入口即化。</p>
+    <div class="where"><b>达濠老市场</b>（菜市口巷一带，渔民区）</div>
+    <div class="xhs">
+      <a href="https://www.xiaohongshu.com/search_result?keyword=%E8%BE%BE%E6%BF%A0%E9%B1%BC%E4%B8%B8" target="_blank">小红书</a>
+      <a class="bili" href="https://search.bilibili.com/all?keyword=%E8%BE%BE%E6%BF%A0%E9%B1%BC%E4%B8%B8" target="_blank">B 站</a>
+    </div>
+  </div>
+
+  <div class="local">
+    <span class="num">5</span>
+    <h4>爱西干面</h4>
+    <span class="tag">汕头老巷独有</span>
+    <p class="why">汕头独有干面，配卤味 + 丸子汤，<strong>广州不存在这个品类</strong>。是镇邦街老巷子里清晨灵魂的早餐之一。一碗 ¥10-15，单人吃刚好。</p>
+    <div class="where"><b>爱西干面</b>（镇邦街总店）</div>
+    <div class="xhs">
+      <a href="https://www.xiaohongshu.com/search_result?keyword=%E6%84%9B%E8%A5%BF%E5%B9%B2%E9%9D%A2" target="_blank">小红书</a>
+      <a class="bili" href="https://search.bilibili.com/all?keyword=%E7%88%B1%E8%A5%BF%E5%B9%B2%E9%9D%A2" target="_blank">B 站</a>
+    </div>
+  </div>
+
+  <div class="local">
+    <span class="num">6</span>
+    <h4>建业酒家熟食线</h4>
+    <span class="tag">本地正餐夜糜</span>
+    <p class="why">不是富苑那种"游客都在拍生腌"——<strong>本地人正餐夜糜大本营</strong>。生腌 0 耐受？没事，<em>卤水拼盘 / 反沙芋 / 厚菇芥菜 / 普宁豆酱鸡 / 鱼饭 / 砂锅粥</em>这条线一样能撑爆汕头夜的灵魂。</p>
+    <div class="where"><b>建业酒家</b>（外马路总店）</div>
+    <div class="xhs">
+      <a href="https://www.xiaohongshu.com/search_result?keyword=%E6%B1%95%E5%A4%B4%E5%BB%BA%E4%B8%9A%E9%85%92%E5%AE%B6" target="_blank">小红书</a>
+      <a class="bili" href="https://search.bilibili.com/all?keyword=%E5%BB%BA%E4%B8%9A%E9%85%92%E5%AE%B6" target="_blank">B 站</a>
+    </div>
+  </div>
+
+  <div class="local">
+    <span class="num">7</span>
+    <h4>朥饼 / 老香橼 / 老药桔</h4>
+    <span class="tag">伴手礼 · 潮式糕饼宇宙</span>
+    <p class="why">意溪朥饼（猪油糕饼非遗）/ 老香橼蜜饯 / 老药桔——<strong>广州几乎只有潮汕会馆能买到，且不是本地新货</strong>。给朋友家人带回去的最佳伴手礼。</p>
+    <div class="where"><b>意溪朥饼</b> / <b>海记朥饼</b> / 国平路老香橼铺</div>
+    <div class="xhs">
+      <a href="https://www.xiaohongshu.com/search_result?keyword=%E6%84%8F%E6%BA%AA%E6%9C%A5%E9%A5%BC" target="_blank">小红书</a>
+      <a class="bili" href="https://search.bilibili.com/all?keyword=%E6%BD%AE%E5%B7%9E%E6%9C%A5%E9%A5%BC" target="_blank">B 站</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- 行程概览 -->
+<h2 class="sec-title"><em>03</em>行程概览 · 住宿时间线</h2>
+
+<div class="timeline">
+  <div class="timeline-row">
+    <div class="day">D1<span class="date">5.31 周日晚</span></div>
+    <div class="what"><span class="tag">抵达</span>广州南 G6304 21:21 → 22:54 抵汕头 · 打车 15min 到小公园 · <b>入住小公园开埠区酒店（全程不换）</b></div>
+  </div>
+  <div class="timeline-row">
+    <div class="day">D2<span class="date">6.1 周一</span></div>
+    <div class="what"><span class="tag">汕头老城</span>益昌粿汁 → 小公园开埠 citywalk → 老姿娘鱼饭午餐 → 酒店午休 → 镇邦街粿食 → 西天巷蚝烙 → <b>建业酒家熟食夜糜</b></div>
+  </div>
+  <div class="timeline-row">
+    <div class="day">D3<span class="date">6.2 周二</span></div>
+    <div class="what"><span class="tag">潮州一日</span>D9637 → 牌坊街 → 官塘狮头鹅 → 工夫茶 21 道 → 韩文公祠 → <b>广济桥 17:30 浮桥拆解仪式 ⭐</b> → G6299 回汕头</div>
+  </div>
+  <div class="timeline-row">
+    <div class="day">D4<span class="date">6.3 周三</span></div>
+    <div class="what"><span class="tag">达濠半日</span>滴滴 7:00 出发 → 达濠老市场<b>鱼丸+豆腐花</b> → 濠江漫步看礐石 → 回市区扫朥饼 → <b>爱西干面收尾</b> → 16:30 出发飞宁波</div>
+  </div>
+</div>
+
+<!-- D1 -->
+<h2 class="sec-title"><em>04</em>D1-D4 完整时间表</h2>
+
+<div class="day-card">
+  <div class="day-head">
+    <div class="left"><h3>D1 · 周日晚抵达</h3><div class="sub">5 月 31 日 · 0 玩 · 落地睡</div></div>
+    <div class="right"><b>住宿</b>小公园开埠区</div>
+  </div>
+  <div class="day-body">
+    <div class="slot">
+      <div class="time">21:21<span class="dur">出发</span></div>
+      <div class="body">
+        <h5>广州南站 → G6304 高铁</h5>
+        <p class="desc">首选班次：<b>G6304 21:21 出发，22:54 抵汕头</b>。如朋友想更早到，可改 D7414 19:33 → 21:08。</p>
+        <p class="meta"><span><b>票价</b>¥190-260</span><span><b>建议</b>提前 30min 到站</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">22:54<span class="dur">抵达</span></div>
+      <div class="body">
+        <h5>汕头站 → 小公园酒店</h5>
+        <p class="desc">出站打车 / 滴滴，15min ¥25-35 到小公园。</p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">23:30<span class="dur">入住</span></div>
+      <div class="body">
+        <h5>小公园开埠区酒店 ⭐</h5>
+        <p class="desc">单人女生强烈推荐住<em>开埠区方圆 1km 内</em>——老城步行可达，民国骑楼围着你睡，治安极好。三档可选：</p>
+        <p class="meta">
+          <span><b>① 连锁标准款</b>Travelodge / 亚朵 ¥350-450</span><br>
+          <span><b>② 老城精品</b>居外·老城精品（骑楼改造）¥500-700</span><br>
+          <span><b>③ 客栈</b>开埠区客栈单人房 ¥250-300</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- D2 -->
+<div class="day-card">
+  <div class="day-head">
+    <div class="left"><h3>D2 · 汕头老城本地深度</h3><div class="sub">6 月 1 日 · 粿汁开场 · 建业熟食收官</div></div>
+    <div class="right"><b>关键词</b>本地早餐 · 粿食 · 鱼饭</div>
+  </div>
+  <div class="day-body">
+    <div class="slot">
+      <div class="time">07:30</div>
+      <div class="body">
+        <h5>益昌粿汁 <span class="star">⭐ 必吃</span></h5>
+        <p class="desc">朋友的<em>汕头第一口</em>。粿皮 + 卤汁 + 鸡蛋 + 卤肠，¥15-25 一份吃饱。"出汕头即吃不到"清单 #1。</p>
+        <p class="meta"><span><b>地址</b>外马路总店</span><span><b>耗时</b>30min</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">09:00</div>
+      <div class="body">
+        <h5>小公园 citywalk + 开埠文化陈列馆</h5>
+        <p class="desc">中山纪念亭 → 南生百货大楼 → 西堤公园 → 开埠文化陈列馆。<b>1860 年开埠至今全国仅存的民国"小公园"放射状街区</b>，骑楼连廊密度天花板。</p>
+        <p class="meta"><span><b>门票</b>免费</span><span><b>耗时</b>2-2.5h</span><span><b>注意</b>陈列馆周一闭馆，路过看建筑外观即可</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">11:30</div>
+      <div class="body">
+        <h5>老姿娘海鲜饭店 <span class="star">⭐⭐ 必吃</span></h5>
+        <p class="desc">本地人带客最多的店。生腌 0 耐受？没事，点这条线：<em>鱼饭一份（巴浪 / 那哥 / 乌鲳任选）+ 卤狮头鹅头 + 蒜蓉粉丝蒸扇贝 + 厚菇芥菜</em>。"出汕头即走味"清单 #3。</p>
+        <p class="meta"><span><b>地址</b>金平区博爱路</span><span><b>人均</b>¥80-150</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">14:00<span class="dur">2h</span></div>
+      <div class="body">
+        <h5>酒店午休 ⚠️</h5>
+        <div class="warn">潮汕人真午睡。14-16 点老城店铺<b>一半关门</b>，硬冲就是看铁门。这段时间回酒店休息或洗澡，是行程最优解。</div>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">16:30</div>
+      <div class="body">
+        <h5>镇邦街粿食 citywalk <span class="star">⭐</span></h5>
+        <p class="desc">现做粿食黄金时段：<em>红桃粿 / 无米粿 / 笋粿 / 韭菜粿 / 鼠曲粿</em>路边铺现蒸现切，每个 ¥3-8。顺路扫<b>老香橼蜜饯铺</b>（伴手礼）。</p>
+        <p class="meta"><span><b>地址</b>镇邦街 / 国平路老市场</span><span><b>耗时</b>1.5h</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">18:00</div>
+      <div class="body">
+        <h5>西天巷蚝烙 + 老姨牛杂粿条</h5>
+        <p class="desc">不是飘香小吃店那家——是<b>西天巷的老铺</b>。蚝烙是潮汕"煎"出灵魂的代表，鸡蛋 + 鲜蚝 + 番薯粉的脆+鲜+糯三重叠加。¥30-50 一份。</p>
+        <p class="meta"><span><b>地址</b>西天巷</span><span><b>人均</b>¥50-80</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">20:00</div>
+      <div class="body">
+        <h5>建业酒家 · 熟食夜糜 <span class="star">⭐⭐⭐ 必吃</span></h5>
+        <p class="desc">本地正餐夜糜大本营。<b>生腌全部跳过</b>，按熟食线点：<em>卤水拼盘（鹅肝/鹅肠/豆干）+ 反沙芋 + 厚菇芥菜 + 普宁豆酱鸡 + 鱼饭 + 砂锅粥</em>。一个人点小份完全 OK。</p>
+        <p class="meta"><span><b>地址</b>外马路</span><span><b>人均</b>¥120-180</span><span><b>22:00 前结束</b></span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- D3 -->
+<div class="day-card">
+  <div class="day-head">
+    <div class="left"><h3>D3 · 潮州一日往返</h3><div class="sub">6 月 2 日 · 工夫茶 21 道 · 浮桥拆解</div></div>
+    <div class="right"><b>关键词</b>古城 · 鹅头 · 工夫茶</div>
+  </div>
+  <div class="day-body">
+    <div class="slot">
+      <div class="time">08:30</div>
+      <div class="body">
+        <h5>汕头站 → D9637 → 潮州站</h5>
+        <p class="desc">高铁 25min，¥17.5。比汕头打车去澄海还快。</p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">09:45</div>
+      <div class="body">
+        <h5>牌坊街 citywalk</h5>
+        <p class="desc">22 座明清牌坊连成一条街，老字号扎堆。必停：<em>胡荣泉鸭母捻</em>（潮州甜品代表）+ <em>老二瓜册</em>（150 年腌菜老铺）+ 老牌德盛粽球。</p>
+        <p class="meta"><span><b>耗时</b>2h</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">12:00</div>
+      <div class="body">
+        <h5>官塘狮头鹅卤鹅店 <span class="star">⭐⭐ 必吃</span></h5>
+        <p class="desc">潮州狮头鹅<b>原产地</b>，外面吃的全是仿制。一份鹅头 ¥120-200，单人可拼小份；卤鹅肝 / 鹅肠 / 鹅胗也是顶配。</p>
+        <p class="meta"><span><b>地址</b>潮州官塘</span><span><b>人均</b>¥100-180</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">14:00</div>
+      <div class="body">
+        <h5>天羽茶斋 / 食茶一刻 · 工夫茶 21 道 <span class="star">⭐⭐⭐ 必体验</span></h5>
+        <p class="desc">"出汕头即走味"清单 · 文化版。<b>潮州工夫茶 21 道全程演示</b>——治器、纳茶、候汤、冲点、刮沫、淋罐、烫盏、洒茶、品啜...每一步主理人都讲。¥80-180 一位，单人很受欢迎。</p>
+        <p class="meta"><span><b>建议提前预约</b>大众点评搜"工夫茶 潮州"</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">15:30</div>
+      <div class="body">
+        <h5>韩文公祠</h5>
+        <p class="desc">韩愈贬潮 8 个月留下的城市印记。登山看潮州古城全景，免费。</p>
+        <p class="meta"><span><b>耗时</b>1h</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">17:30</div>
+      <div class="body">
+        <h5>广济桥（湘子桥）· 浮桥拆解仪式 + 日落 <span class="star">⭐⭐⭐ 不可错过</span></h5>
+        <p class="desc">世界最早启闭式桥梁，宋代始建。重头戏：<b>每日 17:30 浮桥拆解仪式</b>——18 艘梭船被船工人工拆开通航，整个过程像古代奇观还原。错过这趟下次要等明天。日落正好斜打在桥上。</p>
+        <p class="meta"><span><b>注意</b>遇大风 / 大雨可能停摆，提前查潮州文旅公众号</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">19:00</div>
+      <div class="body">
+        <h5>阿彬牛肉店 / 老牌德盛粽球</h5>
+        <p class="desc">潮州本地牛肉店（不是连锁）。如不想吃牛肉，可换"阿龙开元粽球"。</p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">20:30</div>
+      <div class="body">
+        <h5>G6299 → 汕头</h5>
+        <p class="desc">30min 抵达。回酒店休息。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- D4 -->
+<div class="day-card">
+  <div class="day-head">
+    <div class="left"><h3>D4 · 达濠半日 + 朥饼扫货</h3><div class="sub">6 月 3 日 · 鱼丸豆腐花 · 收官离汕</div></div>
+    <div class="right"><b>关键词</b>达濠 · 离岛感 · 伴手礼</div>
+  </div>
+  <div class="day-body">
+    <div class="slot">
+      <div class="time">07:00</div>
+      <div class="body">
+        <h5>滴滴出发 → 达濠</h5>
+        <p class="desc">小公园 → 达濠老市场，<b>滴滴 25-30min ¥35-50</b>，走礐石海湾大桥。单人完全 OK，治安一流。</p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">07:30</div>
+      <div class="body">
+        <h5>达濠老市场早市 <span class="star">⭐⭐ 必吃</span></h5>
+        <p class="desc">"出汕头即吃不到"清单 #4。<b>达濠鱼丸 + 达濠豆腐花</b>必须本地吃——鱼丸软嫩到搁 2 小时口感就垮，运不走。豆腐花是国家地理标志。一碗 ¥10-15，单人吃饱。</p>
+        <p class="meta"><span><b>地址</b>菜市口巷一带</span><span><b>注意</b>渔民区比市区粗粝，但味道顶配</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">09:00</div>
+      <div class="body">
+        <h5>濠江沿岸漫步 + 远眺礐石</h5>
+        <p class="desc">达濠隔海正对礐石公园，1km 江面对岸就是<b>礐石全景</b>。沿江散步 1h，单人女生友好的"离岛感"半日。</p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">10:30</div>
+      <div class="body">
+        <h5>滴滴回市区</h5>
+        <p class="desc">25min ¥40，回小公园。</p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">11:30</div>
+      <div class="body">
+        <h5>朥饼老铺扫货 <span class="star">⭐</span></h5>
+        <p class="desc">"出汕头即吃不到"清单 #7。<b>意溪朥饼 / 海记朥饼 / 老香橼蜜饯</b>—— 潮式糕饼宇宙，给朋友家人带的伴手礼。¥30-80 一盒。</p>
+        <p class="meta"><span><b>地址</b>国平路 / 老妈宫附近</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">13:00</div>
+      <div class="body">
+        <h5>爱西干面 <span class="star">⭐ 必吃</span></h5>
+        <p class="desc">"出汕头即吃不到"清单 #5。汕头独有干面，配卤味 + 丸子汤。镇邦街老巷子里清晨灵魂的早餐之一，但中午吃也行。¥15-25 一份。</p>
+        <p class="meta"><span><b>地址</b>镇邦街总店</span></p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">15:00</div>
+      <div class="body">
+        <h5>回酒店收行李</h5>
+        <p class="desc">退房 + 整理朥饼伴手礼。</p>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time">16:30</div>
+      <div class="body">
+        <h5>出发去宁波</h5>
+        <p class="desc">两条路径：<br>① <b>揭阳潮汕机场直飞宁波</b>（最快 2h，约 ¥800-1500）<br>② 高铁汕头 → 厦门 → 宁波（中转，约 8h）</p>
+        <p class="meta"><span><b>建议</b>飞机更省力，单人推荐</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Tips -->
+<div class="tips">
+  <h3>📌 单人女生九条 Tips（必看）</h3>
+  <div class="tips-grid">
+    <div class="tip">
+      <div class="label">TIP 01 · 生腌</div>
+      <div class="text">本版已全程<b>避开生腌</b>，但提醒：路过排档看到"血蚌 / 虾蛄 / 膏蟹冻"在冰床上的<b>不要好奇尝</b>，对生海鲜不耐受者绝对避。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 02 · 周一闭馆</div>
+      <div class="text">开埠文化陈列馆周一闭馆。已避开排在外面 citywalk，看建筑外观即可。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 03 · 潮汕午睡</div>
+      <div class="text">14-16 点店铺<b>一半关门</b>，硬冲会扑空。D2 必须午休。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 04 · 浮桥时间</div>
+      <div class="text">广济桥 17:30 浮桥拆解，遇大风 / 大雨停摆。提前查"潮州文旅"公众号。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 05 · 治安</div>
+      <div class="text">汕头老城单人女生友好度极高。<b>礐石 / 达濠 18 点前回岸</b>，渔民区夜晚照明少。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 06 · 工夫茶预约</div>
+      <div class="text">天羽茶斋 / 食茶一刻周末单人席位紧张。<b>提前 1 天大众点评预约</b>。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 07 · 雨季</div>
+      <div class="text">6 月初汕头进入前汛期，<b>带折叠伞</b>。下大雨广济桥浮桥可能停摆。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 08 · 现金</div>
+      <div class="text">老市场粿食 / 老香橼铺<b>部分收现金 / 微信</b>，不收支付宝。建议带 ¥200 现金应急。</div>
+    </div>
+    <div class="tip">
+      <div class="label">TIP 09 · 朥饼托运</div>
+      <div class="text">意溪朥饼有猪油，<b>夏天易化</b>。带回宁波建议托运 / 真空包装。</div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  本规划基于 Letty 京都 v9 行程范式（5 段：Hero / 关键决策 / 行程概览 / 本地挖宝 / D1-D4 完整时间表 + Tips）<br>
+  替友规划版 · 2026.5.29 制 · WOW 锚点 = 离开汕头吃不到的 7 类本地货<br>
+  📕 小红书 / 📺 B 站 跳转按钮 → 朋友点一下能看真实游客帖
+</footer>
+
+</body>
+</html>
